@@ -1,0 +1,665 @@
+/* Google Font Import - MUST be at VERY TOP of CSS file */
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap');
+/* General Styles */
+*
+body {
+    font-family: 'Lato', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Top Bar Styles */
+.top-bar {
+    background-color: #3e3e3e;
+    padding: 5px 0;
+}
+
+.top-bar .nav {
+    align-items: center;
+}
+
+.top-bar .nav-link {
+    color: #fff;
+    font-size: 12px;
+    padding: 5px 10px;
+    border-right: 1px solid #666;
+    line-height: 1;
+}
+
+.top-bar .nav-link:last-child {
+    border-right: none;
+}
+
+.top-bar .nav-link i {
+    margin-right: 5px;
+}
+
+/* Navbar Styles */
+.navbar {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 15px 0;
+}
+
+.navbar-brand .logo {
+    height: 40px;
+}
+
+.navbar-nav .nav-link {
+    color: #333;
+    font-weight: 600;
+    padding: 10px 15px;
+    margin: 0 5px;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #ec5242;
+}
+
+.navbar-nav .campaign {
+    color: #ec5242;
+    border: 3px solid #ec5242;
+    padding: 5px 10px;
+    margin-left: 15px;
+}
+
+/* Responsive Styles */
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        background-color: #fff;
+        padding: 15px;
+        margin-top: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+    
+    .navbar-nav .nav-item {
+        margin: 5px 0;
+    }
+    
+    .navbar-nav .campaign {
+        margin-left: 0;
+        display: inline-block;
+    }
+    
+}
+
+ .home-page  .hero-section { 
+      background-image: url('images/background.jpeg.jpg');
+    height:auto;
+  background-size: cover;
+background-position: center;
+text-align:left;}
+.program-page .hero-section {
+    background-image: url('Images/project2.jpg');
+    height: auto;
+    background-size: cover;
+    background-position: center;
+    text-align:center;
+}
+/* Color Variables */
+:root {
+    --primary-color: #ff4d38;
+    --secondary-color: #342c2cca;
+    --text-color: #2b2626c0;
+    --light-gray: #060606;
+}
+.program-page .partner-divider {
+            width: 30px;
+            height: 2px;
+            background-color: #ee0505;
+            background-color: rgb(243, 17, 17);
+            background-color: rgb(248, 13, 13);
+            margin: 0 auto 30px;
+        }
+        .about-page .schedule-divider {
+            width: 30px;
+            height: 2px;
+            background-color: #ee0505;
+            border-top: 2px solid #534848e7;
+            margin: 2rem 0;
+        }
+        .program-page .day-highlight {
+            background-color: #fef7f7;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+        }
+        .chinese-quote {
+            font-style: italic;
+            margin-bottom: 1rem;
+            display: block;
+        }
+        .quote-box {
+            border: 1px solid #dee2e6; /* Light gray solid border */
+            border-radius: 6px; /* Slightly rounded corners */
+            padding: 1rem; /* Spacing inside the box */
+            margin: 1rem 0; /* Spacing outside the box */
+            background-color: #f8f9fa; /* Optional light background */
+        }
+        .chinese-text {
+            font-size: 1.2rem;
+            margin-top: 0.5rem;
+        }
+           .summit-card {
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 20px;
+            height: 250px; /* Fixed height for cards */
+        }
+        .summit-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .summit-content {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0, 0, 0, 0.6);
+            color: rgb(239, 235, 235);
+            padding: 20px;
+            text-align: center;
+        }
+        .year-badge {
+            background-color: #f8f9fa;
+            color: #333;
+            font-weight: bold;
+            padding: 5px 15px;
+            border-radius: 20px;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+/* Program About page background*/
+
+ 
+/* Base Styles */
+body {
+  text-align: left;
+    font-family: 'Lato', sans-serif;
+    color: var(--text-color);
+}
+/* Change from centered to left-aligned */
+.hero-section {
+    text-align: center; /* Text 'center' */
+    padding: 100px 20px;
+    max-width: 1200px; /* Add max-width for better readability */
+    margin: 0 auto; /* This keeps it centered on page */
+}
+
+/* container styles, update them too */
+.container {
+    text-align: center; /* Ensure this isn't overriding */
+    padding-left: 10px; /* Add some left padding */
+}
+
+
+/* Program Section */
+.program-section {
+    background-color:rgb(35, 33, 33);
+    color: rgb(13, 13, 13);
+    padding: 60px 0;
+}
+
+        .program-card:hover {
+            border-color: #ff6b00; /* Orange border on hover */
+            transform: translateY(-5px);
+        }
+        .program-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #ff6b00; /* Orange text */
+        }
+.section-title {
+    text-align:center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-weight: 700;
+    position: relative;
+    padding-bottom: 15px;
+    color: rgb(247, 243, 243);
+}
+
+/* Program Cards */
+
+.program-card:hover {
+    border: 1px solid rgb(86, 83, 83);
+    transform: scale(1.02);
+}
+
+.program-icon {
+    font-size: 2.5rem;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.program-title {
+    color: var(--primary-color);
+    font-weight: 700;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.program-description {
+    color: white;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+/* Program Link */
+.program-link {
+    color: rgb(239, 237, 244);
+    text-decoration: underline;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+.program-link:hover {
+    color: var(--primary-color);
+}
+
+
+/* Base styles for entire page */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Lato', sans-serif;
+    background-color: #0c0c0c;
+    color: #2c2c2c;
+}
+
+/* Hero section container */
+.hero-section {
+    background-image: url('Images/background.jpeg.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 100px 20px;
+    text-align: left; /* Align text to the left */
+    color: #111010;
+}
+ /* Custom styles to match the image */
+        .nav-divider {
+            color: #ccc;
+            padding: 0 8px;
+        }
+        .breadcrumb {
+            background-color: transparent;
+            padding: 0.5rem 0;
+            margin-bottom: 0;
+            font-size: 0.9rem;
+            justify-content: flex-end; /* Align breadcrumb to right */
+        }
+        .breadcrumb-item.active {
+            color: #000;
+            font-weight: 500;
+        }
+        /* Align container content to right */
+        .breadcrumb-container {
+            display: flex;
+            justify-content: flex-end;
+        }
+/* Greeting text styling */
+.greeting {
+    font-size: 28px;
+    font-weight: 300;
+    color: #f12323;
+    margin-bottom: 20px;
+}
+
+/* Creative Commons title */
+.creative-commons {
+    font-size: 38px;
+    font-weight: 900;
+    color: #db321fe1;
+    margin-bottom: 5px;
+}
+
+/* Global Summit subtitle */
+.global-summit {
+    font-size: 50px;
+    font-weight: 900;
+    color: #ea1e08;
+    line-height: 1;
+}
+
+/* Year text */
+.year {
+    font-size: 48px;
+    font-weight: 700;
+    color: #d12d08fa;
+    margin-bottom: 60px;
+}
+
+/* Description paragraph */
+.description {
+    font-size: 18px;
+    font-weight: 400;
+    max-width: 800px;
+    margin: 0 auto 30px;
+    line-height: 1.6;
+    padding: 0 20px;
+    color: #0e0404;
+}
+
+/* Date information */
+.date {
+  color: #0b0b0b;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+/* Location information */
+.location {
+  color: #101010;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .greeting { font-size: 22px; }
+    .creative-commons { font-size: 25px; }
+    .global-summit { font-size: 32px; }
+    .year { font-size: 30px; }
+    .description { font-size: 16px; }
+    .date { font-size: 20px; }
+    .location { font-size: 16px; }
+}
+/* Base Styles */
+body {
+    font-family: 'Lato', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #0b0b0b;
+    line-height: 1.6;
+}
+
+/* Speakers Section */
+.speakers-section {
+    padding: 60px 20px;
+    background-color: #0a0a0a;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #2c2c2c;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 2px;
+    background-color: #ee2222;
+}
+
+/* Speakers Grid */
+.speakers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 30px;
+}
+
+/* Speaker Card */
+.speaker-card {
+    display: flex;
+    background-color: white;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.speaker-image {
+    flex: 0 0 120px;
+    background-color: #e5e5e5;
+}
+
+.speaker-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.speaker-info {
+    flex: 1;
+    padding: 20px;
+}
+
+.speaker-name {
+    font-size: 20px;
+    margin: 0 0 5px 0;
+    color: #2c2c2c;
+}
+
+.speaker-title {
+    font-size: 14px;
+    color: #101010;
+    font-style: italic;
+    margin: 0 0 10px 0;
+}
+
+.speaker-divider {
+    width: 30px;
+    height: 1px;
+    background-color: #d3d3d3;
+    margin: 10px 0;
+}
+
+.speaker-bio {
+    font-size: 14px;
+    color: #555;
+    margin: 0;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .speakers-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .speaker-card {
+        flex-direction: column;
+    }
+    
+    .speaker-image {
+        flex: 0 0 200px;
+    }
+}
+  .partner-divider {
+            width: 30px;
+            height: 2px;
+            background-color: #ee0505;
+            background-color: rgb(243, 17, 17);
+            background-color: rgb(248, 13, 13);
+            margin: 0 auto 30px;
+        }
+body {
+            font-family:Arial, Helvetica, sans-serif;
+            background-color: #5b4b4b;
+            background-color: rgb(71, 59, 59);
+            background-color: rgba(57, 49, 49, 0.1);
+            color: rgb(242, 234, 234);
+            margin: 0;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        
+        .partner-header {
+          background-color: black;
+            font-size: 28px;
+            font-weight: normal;
+            margin-bottom: 20px;
+        }
+      
+        .partner-logos {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            margin-bottom: 40px;
+            background-color: black;
+            background-color:#070808;
+            background-color: rgba(3, 3, 3, 0.1);
+        }
+        
+        .partner-logo {
+            font-size: 32px;
+            color: #0f0101;
+            text-transform: uppercase;
+        }
+        
+        .partner-logo.bold {
+            font-weight: bold;
+            color: rgb(8, 8, 8);
+        }
+
+        
+        .footer {
+            background-color: rgb(13, 13, 13);
+            padding: 30px;
+            margin-top: 40px;
+        }
+        
+        .copyright {
+            color: #333;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        
+        .license {
+            color: #f96d6d;
+            font-size: 11px;
+            line-height: 1.5;
+        }
+        .program-page .cc-footer {
+            background-color: rgb(43, 39, 39);
+            padding: 30px;
+            margin-top: 40px;
+            font-size: 0.7rem;
+            border-top: 1px solid #dee2e6;
+        }
+        .cc-logo {
+            height: 30px;
+            margin: 0 10px;
+            vertical-align: text-bottom;
+        }
+      
+        /* --- Media Queries for Responsiveness (Place this AFTER all your base/mobile styles) --- */
+
+/* Breakpoint 1: For screens 600px wide and larger (e.g., small tablets in portrait) */
+@media screen and (min-width: 600px) {
+    header h1 {
+        font-size: 2.2rem; /* Slightly larger heading on medium screens */
+    }
+
+    nav ul {
+        flex-direction: row; /* Navigation items now horizontal */
+        justify-content: center; /* Center them */
+    }
+
+    nav ul li {
+        margin: 0 15px; /* Space them out horizontally */
+        margin-bottom: 0; /* Remove vertical margin */
+    }
+
+    .hero h2 {
+        font-size: 2.8rem; /* Larger hero heading */
+    }
+
+    .hero p {
+        font-size: 1.2rem; /* Larger hero text */
+    }
+
+    .features {
+        flex-direction: row; /* Arrange feature cards side-by-side */
+        flex-wrap: wrap; /* Allow cards to wrap to next line if needed */
+        justify-content: center; /* Center cards in the row */
+    }
+
+    .feature-card {
+        /* Two cards per row for medium screens */
+        flex: 1 1 calc(50% - 30px); /* 50% width minus half the gap on each side */
+        max-width: calc(50% - 30px); /* Prevent them from becoming too wide */
+    }
+
+    .about h2 {
+        font-size: 2.5rem; /* Larger about heading */
+    }
+}
+
+/* Breakpoint 2: For screens 900px wide and larger (e.g., larger tablets, laptops) */
+@media screen and (min-width: 900px) {
+    header {
+        display: flex; /* Use flexbox for header content */
+        justify-content: space-between; /* Space out title and nav */
+        align-items: center;
+        padding: 1rem 30px; /* More padding on sides */
+    }
+
+    header h1 {
+        margin-bottom: 0; /* Remove bottom margin as it's now horizontal */
+    }
+
+    nav ul {
+        margin-top: 0; /* Remove top margin */
+    }
+
+    .hero {
+        padding: 60px 40px; /* More padding for a grander look */
+    }
+
+    .hero h2 {
+        font-size: 3.5rem; /* Even larger hero heading */
+    }
+
+    .hero p {
+        font-size: 1.4rem; /* Even larger hero text */
+    }
+
+    .cta-button {
+        padding: 15px 30px; /* Larger button */
+        font-size: 1.2rem;
+    }
+
+    .features {
+        /* Three cards per row for larger screens */
+        flex-wrap: wrap; /* Ensure wrapping is still allowed */
+        justify-content: space-between; /* Distribute cards evenly */
+    }
+
+    .feature-card {
+        flex: 1 1 calc(33.333% - 20px); /* 33.333% width minus gap */
+        max-width: calc(33.333% - 20px);
+    }
+}
+
+/* Breakpoint 3: For screens 1200px wide and larger (e.g., large desktops) */
+@media screen and (min-width: 1200px) {
+    /* No additional changes needed for this example, as `max-width: 1200px` on `main`
+       and current flex settings handle it well. You could add more here if your
+       design requires specific adjustments for very large screens. */
+    .features {
+        justify-content: space-around; /* Or space-between depending on desired look */
+    }
+
+    .feature-card {
+        flex: 1 1 calc(25% - 15px); /* Four cards per row */
+        max-width: calc(25% - 15px);
+    }
+}
+
